@@ -11,6 +11,8 @@ __pycache__/
 build/
 dist/
 .pytest_cache/
+.pytest-tmp*/
+.acceptance-private/
 .coverage
 htmlcov/
 
